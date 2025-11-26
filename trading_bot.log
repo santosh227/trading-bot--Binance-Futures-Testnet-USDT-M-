@@ -1,0 +1,5 @@
+2025-11-26 18:50:46,095 - TradingBot - INFO - Trading Bot initialized in TESTNET mode
+2025-11-26 18:51:22,291 - TradingBot - INFO - Trading Bot initialized in TESTNET mode
+2025-11-26 19:05:27,516 - TradingBot - INFO - Trading Bot initialized in TESTNET mode
+2025-11-26 19:05:48,150 - TradingBot - INFO - Placing MARKET SELL order: BTCUSDT - Quantity: 10.0
+2025-11-26 19:05:48,783 - TradingBot - ERROR - Binance API Error: 400 - Margin is insufficient.

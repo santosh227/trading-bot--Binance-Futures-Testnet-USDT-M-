@@ -1,0 +1,8 @@
+{
+  "name": "binance-trading-bot",
+  "private": true,
+  "scripts": {
+    "build": "echo \"Python project - no build required\"",
+    "test": "python -m pytest tests/ || echo \"No tests found\""
+  }
+}

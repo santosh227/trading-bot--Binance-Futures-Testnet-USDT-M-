@@ -1,0 +1,21 @@
+2025-11-25 19:00:21,220 - TradingBot - INFO - Trading Bot initialized in TESTNET mode
+2025-11-25 19:00:53,138 - TradingBot - INFO - Trading Bot initialized in TESTNET mode
+2025-11-25 19:01:00,281 - TradingBot - INFO - Fetching account balance...
+2025-11-25 19:01:01,549 - TradingBot - INFO - Account balance retrieved successfully
+2025-11-25 19:02:19,311 - TradingBot - INFO - Fetching current price for BTCUSDT...
+2025-11-25 19:02:19,720 - TradingBot - INFO - BTCUSDT current price: 87569.3
+2025-11-25 19:03:03,141 - TradingBot - INFO - Fetching open orders...
+2025-11-25 19:03:03,566 - TradingBot - INFO - Found 0 open order(s)
+2025-11-25 19:03:38,166 - TradingBot - INFO - Placing MARKET BUY order: BTCUSDT - Quantity: 1.0
+2025-11-25 19:03:38,672 - TradingBot - INFO - Market order placed successfully: Order ID 10626338424
+2025-11-25 19:03:38,673 - TradingBot - INFO - Order details: {'orderId': 10626338424, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'yTZKrtbNnoby4gnYZ9xNry', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '1.000', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1764077618238}
+2025-11-25 19:03:57,370 - TradingBot - INFO - Fetching open orders...
+2025-11-25 19:03:57,777 - TradingBot - INFO - Found 0 open order(s)
+2025-11-25 19:22:20,475 - TradingBot - INFO - Fetching order status for Order ID: 3222222...
+2025-11-25 19:22:21,337 - TradingBot - ERROR - Binance API Error: 400 - Order does not exist.
+2025-11-25 19:23:36,629 - TradingBot - INFO - Placing MARKET SELL order: BTCUSDT - Quantity: 1.0
+2025-11-25 19:23:36,786 - TradingBot - INFO - Market order placed successfully: Order ID 10626406866
+2025-11-25 19:23:36,786 - TradingBot - INFO - Order details: {'orderId': 10626406866, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'pz0QFuAorzkKlQXicdu82S', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '1.000', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1764078816439}
+2025-11-25 19:23:58,113 - TradingBot - INFO - Placing LIMIT BUY order: BTCUSDT - Quantity: 10.0 - Price: 2000.0
+2025-11-25 19:23:58,260 - TradingBot - INFO - Limit order placed successfully: Order ID 10626407046
+2025-11-25 19:23:58,261 - TradingBot - INFO - Order details: {'orderId': 10626407046, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'ezfMDPm4zjjFM61ehDpCKW', 'price': '2000.00', 'avgPrice': '0.00', 'origQty': '10.000', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1764078837915}
